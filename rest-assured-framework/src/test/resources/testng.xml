@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="LifeGuard AI API Test Suite" verbose="2" parallel="false">
+
+    <parameter name="environment" value="dev"/>
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Gemini First Aid Chat Tests" enabled="true">
+        <classes>
+            <class name="com.lifeguard.gemini.GeminiFirstAidChatTest"/>
+        </classes>
+    </test>
+
+    <test name="Gemini Nearby Places Tests" enabled="true">
+        <classes>
+            <class name="com.lifeguard.gemini.GeminiNearbyPlacesTest"/>
+        </classes>
+    </test>
+
+    <test name="Firebase Authentication Tests" enabled="true">
+        <classes>
+            <class name="com.lifeguard.firebase.FirebaseAuthTest"/>
+        </classes>
+    </test>
+
+    <test name="Firebase Firestore Tests" enabled="true">
+        <classes>
+            <class name="com.lifeguard.firebase.FirebaseFirestoreTest"/>
+        </classes>
+    </test>
+
+    <test name="End-to-End Tests" enabled="true">
+        <classes>
+            <class name="com.lifeguard.integration.EndToEndTest"/>
+        </classes>
+    </test>
+
+</suite>

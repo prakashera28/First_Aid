@@ -1,0 +1,58 @@
+[
+  {
+    "id": "msg1",
+    "role": "user",
+    "text": "What are the steps to perform CPR on an adult?",
+    "timestamp": 1700000000000,
+    "expectedKeywords": ["compress", "chest", "breath", "CPR", "pump"]
+  },
+  {
+    "id": "msg2",
+    "role": "user",
+    "text": "Someone is choking. What do I do?",
+    "timestamp": 1700000001000,
+    "expectedKeywords": ["heimlich", "back", "thrust", "abdominal", "cough"]
+  },
+  {
+    "id": "msg3",
+    "role": "user",
+    "text": "How do I treat a severe burn?",
+    "timestamp": 1700000002000,
+    "expectedKeywords": ["cool", "water", "burn", "skin", "cover"]
+  },
+  {
+    "id": "msg4",
+    "role": "user",
+    "text": "What are the signs of a stroke?",
+    "timestamp": 1700000003000,
+    "expectedKeywords": ["face", "arm", "speech", "time", "FAST"]
+  },
+  {
+    "id": "msg5",
+    "role": "user",
+    "text": "How do I stop heavy bleeding from a wound?",
+    "timestamp": 1700000004000,
+    "expectedKeywords": ["pressure", "cloth", "bleed", "wound", "compress"]
+  },
+  {
+    "id": "msg6",
+    "role": "user",
+    "text": "What do I do if someone is having a seizure?",
+    "timestamp": 1700000005000,
+    "expectedKeywords": ["seizure", "safe", "side", "cushion", "time"]
+  },
+  {
+    "id": "msg7",
+    "role": "user",
+    "text": "How to treat heat stroke?",
+    "timestamp": 1700000006000,
+    "expectedKeywords": ["cool", "shade", "water", "heat", "temperature"]
+  },
+  {
+    "id": "msg8",
+    "role": "user",
+    "text": "Someone is unresponsive and not breathing. What do I do?",
+    "timestamp": 1700000007000,
+    "expectedKeywords": ["emergency", "CPR", "ambulance", "911", "112"]
+  }
+]

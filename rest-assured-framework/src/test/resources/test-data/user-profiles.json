@@ -1,0 +1,46 @@
+[
+  {
+    "id": "valid_profile_1",
+    "description": "Standard adult profile",
+    "displayName": "Ravi Kumar",
+    "email": "ravi.kumar@test.com",
+    "mobile": "9876543210",
+    "emergencyContact": "9876543211",
+    "bloodGroup": "B+",
+    "healthIssues": "None",
+    "language": "en-US"
+  },
+  {
+    "id": "valid_profile_2",
+    "description": "Profile with health conditions",
+    "displayName": "Priya Sharma",
+    "email": "priya.sharma@test.com",
+    "mobile": "9123456789",
+    "emergencyContact": "9123456780",
+    "bloodGroup": "O+",
+    "healthIssues": "Diabetes, Hypertension",
+    "language": "hi-IN"
+  },
+  {
+    "id": "valid_profile_3",
+    "description": "Telugu language preference",
+    "displayName": "Venkata Rao",
+    "email": "venkata.rao@test.com",
+    "mobile": "9988776655",
+    "emergencyContact": "9988776644",
+    "bloodGroup": "AB+",
+    "healthIssues": "Asthma",
+    "language": "te-IN"
+  },
+  {
+    "id": "valid_profile_4",
+    "description": "Tamil language preference",
+    "displayName": "Meenakshi Sundaram",
+    "email": "meenakshi.s@test.com",
+    "mobile": "9443322110",
+    "emergencyContact": "9443322111",
+    "bloodGroup": "A-",
+    "healthIssues": "Heart condition",
+    "language": "ta-IN"
+  }
+]
