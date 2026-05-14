@@ -17,7 +17,7 @@ public final class TestData {
 
     public static final String SQL_INJECTION   = "' OR '1'='1";
     public static final String XSS_PAYLOAD     = "<script>alert('xss')</script>";
-    public static final String LONG_USER_ID    = "a".repeat(256);
+    public static final String LONG_USER_ID    = new String(new char[256]).replace('\0', 'a');
     public static final String SPECIAL_CHARS   = "user!@#$%^&*()";
 
     // --- Expected error patterns ---
