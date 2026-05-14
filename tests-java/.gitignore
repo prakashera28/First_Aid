@@ -1,0 +1,8 @@
+target/
+reports/allure-results/
+reports/allure-report/
+reports/screenshots/
+reports/videos/
+reports/test-run*.log
+.env
+*.class

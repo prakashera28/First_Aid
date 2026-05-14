@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BofA Login Automation Suite" verbose="1" parallel="methods" thread-count="3">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Login Page - UI Elements" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginPageUITest"/>
+        </classes>
+    </test>
+
+    <test name="Login Page - Field Interactions" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginFieldInteractionTest"/>
+        </classes>
+    </test>
+
+    <test name="Login Page - Validation" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginValidationTest"/>
+        </classes>
+    </test>
+
+    <test name="Login Page - Security" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginSecurityTest"/>
+        </classes>
+    </test>
+
+    <test name="Login Page - Navigation" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginNavigationTest"/>
+        </classes>
+    </test>
+
+    <test name="Login Page - Accessibility" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginAccessibilityTest"/>
+        </classes>
+    </test>
+
+    <test name="Homepage Sign-In Flow" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginFromHomepageTest"/>
+        </classes>
+    </test>
+
+    <test name="Mobile Login" preserve-order="true">
+        <classes>
+            <class name="com.boa.automation.tests.LoginMobileTest"/>
+        </classes>
+    </test>
+
+</suite>

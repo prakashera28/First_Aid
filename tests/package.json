@@ -1,0 +1,25 @@
+{
+  "name": "boa-playwright-pom",
+  "version": "1.0.0",
+  "description": "Playwright POM automation framework for Bank of America login page",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:mobile": "npx playwright test --project=mobile-chrome --project=mobile-safari",
+    "test:login": "npx playwright test specs/login.spec.ts",
+    "test:homepage": "npx playwright test specs/loginFromHomepage.spec.ts",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:report": "npx playwright show-report reports/html",
+    "install:browsers": "npx playwright install --with-deps"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^22.0.0",
+    "typescript": "~5.8.2",
+    "dotenv": "^16.4.5"
+  }
+}
